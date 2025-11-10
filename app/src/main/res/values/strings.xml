@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Organizador_De_Viajes</string>
+    <string name="title_activity_splash_login_screen">SplashLoginScreen</string>
+</resources>
